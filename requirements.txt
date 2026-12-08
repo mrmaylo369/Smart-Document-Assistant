@@ -1,0 +1,4 @@
+pypdf
+pyttsx3
+pillow
+pytesseract
