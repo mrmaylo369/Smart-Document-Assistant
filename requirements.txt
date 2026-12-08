@@ -1,4 +1,5 @@
-pypdf
-pyttsx3
+streamlit
+easyocr
 pillow
-pytesseract
+numpy
+pypdf
